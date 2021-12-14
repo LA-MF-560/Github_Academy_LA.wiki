@@ -5,4 +5,4 @@ Just open a Github Academy in Landshut (Germany) for 16-20 years IT Guy & Girls 
 
 Which language will we use?.
 
-Will write later.Have a nice day.
+Will write later. Have a nice day.
